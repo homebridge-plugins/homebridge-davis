@@ -1,8 +1,6 @@
 # Homebridge Davis (Fixed) 
 This is a Homebridge plugin that allows you to integrate your Davis WeatherLink Live station. 
 
-[![verified-by-homebridge](https://badgen.net/badge/homebridge/verified/purple)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
-
 ## Manual Installation
 You must have Homebridge already installed, then just install the plugin by running `npm install -g homebridge-davis`
 
